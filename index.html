@@ -1,0 +1,19 @@
+<!-- هيكل HTML للجوال -->
+<div class="phone-container">
+    <div class="loading-screen">
+        <!-- هنا تضع أيقونة التحميل أو اسم النظام -->
+        <p>جاري التشغيل...</p>
+    </div>
+    <!-- هنا ستضع محتوى الجوال والتطبيقات -->
+</div>
+<div class="social-container">
+  <button onclick="window.open('https://x.com', '_blank')">تويتر (X)</button>
+  <button onclick="window.open('https://snapchat.com', '_blank')">سناب شات</button>
+  <button onclick="window.open('https://instagram.com', '_blank')">إنستقرام</button>
+</div>
+
+<style>
+  .social-container { display: flex; gap: 10px; justify-content: center; padding: 20px; }
+  button { padding: 10px 20px; cursor: pointer; border-radius: 8px; border: none; background: #007bff; color: white; }
+  button:hover { background: #0056b3; }
+</style>
